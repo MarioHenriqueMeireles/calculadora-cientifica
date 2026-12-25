@@ -2,11 +2,11 @@
 
 Projeto demonstrativo do artigo **Definindo o método de trabalho**, da série sobre desenvolvimento com agentes de IA.
 
-## Passo 1 — versão v0.1.1
+## Passo 1 — versão v0.1.2
 
 Esta versão contém somente os artefatos iniciais. Não disponibiliza código-fonte da aplicação. O leitor deverá utilizar os artefatos para desenvolver sua própria implementação com Codex ou Claude, à medida que os passos seguintes forem publicados.
 
-A versão v0.1.1 corrige a organização das pastas do passo 1, preservando os artefatos operacionais e a versão anterior.
+A versão v0.1.2 complementa a estrutura do passo 1 com as pastas pedagógicas de código-fonte e testes, preservando os artefatos operacionais e as versões anteriores.
 
 ## Sumário
 
@@ -17,6 +17,8 @@ A versão v0.1.1 corrige a organização das pastas do passo 1, preservando os a
 - [Arquitetura](docs/arquitetura/README.md) — Definições arquiteturais do produto.
 - [Decisões](docs/decisoes/README.md) — Registro das decisões tomadas durante o desenvolvimento.
 - [Execução](docs/execucao/README.md) — Planos e registros de execução das atividades.
+- [Código-fonte](src/README.md) — Pasta destinada à implementação pelo leitor.
+- [Testes](tests/README.md) — Pasta destinada aos testes produzidos pelo leitor.
 - [Instruções operacionais de entrada](AGENTS.md) e [entrada para Claude](CLAUDE.md).
 
 ## Como acompanhar

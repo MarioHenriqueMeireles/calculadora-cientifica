@@ -20,4 +20,4 @@ O projeto poderá ser desenvolvido utilizando Codex ou Claude. Os artefatos oper
 
 ## Estado
 
-Passo 1 — v0.1.1. Definição inicial, sem implementação autorizada. Requisitos detalhados, arquitetura e planejamento serão estabelecidos posteriormente.
+Passo 1 — v0.1.2. Definição inicial, sem implementação autorizada. Requisitos detalhados, arquitetura e planejamento serão estabelecidos posteriormente.
