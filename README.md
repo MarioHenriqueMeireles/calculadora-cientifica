@@ -24,3 +24,16 @@ A versão v0.1.2 complementa a estrutura do passo 1 com as pastas pedagógicas d
 ## Como acompanhar
 
 Consulte os artefatos da versão correspondente ao passo do artigo. Configure o diretório local conforme seu ambiente. Os READMEs são exclusivamente pedagógicos e não devem integrar o contexto dos agentes. Nesta etapa não há autorização para implementar a aplicação.
+
+
+## Passo 2 — versão v0.2.0
+
+Mapeamento inicial, pendente de refinamento e aprovação. Consulte a [delegação](docs/requisitos/DELEGACAO-02.md) e a [resposta integral](docs/requisitos/RESPOSTA-DELEGACAO-02.md).
+
+- [2. Requisitos funcionais](docs/requisitos/REQUISITOS-FUNCIONAIS.md)
+- [3. Requisitos não funcionais](docs/requisitos/REQUISITOS-NAO-FUNCIONAIS.md)
+- [4. Delimitação inicial do escopo](docs/requisitos/ESCOPO.md)
+- [5. Lacunas identificadas](docs/requisitos/LACUNAS.md)
+- [6. Decisões a serem tomadas](docs/requisitos/DECISOES-PENDENTES.md)
+- [7. Priorização inicial dos requisitos](docs/requisitos/PRIORIZACAO.md)
+- [8. Resultado do mapeamento](docs/requisitos/RESULTADO-MAPEAMENTO.md)
