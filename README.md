@@ -56,3 +56,7 @@ Proposta de governança e método, pendente de aprovação.
 - [EVOLUCAO-DO-METODO.md](docs/metodo/EVOLUCAO-DO-METODO.md)
 - [DELEGACAO-03.md](docs/metodo/DELEGACAO-03.md)
 - [RESPOSTA-DELEGACAO-03.md](docs/metodo/RESPOSTA-DELEGACAO-03.md)
+
+## Passo 3 — complemento v0.3.1
+
+- [Organização dos documentos por tipo de uso](docs/ORGANIZACAO-DOCUMENTAL.md) — material exclusivamente pedagógico.
