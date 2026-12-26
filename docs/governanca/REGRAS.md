@@ -6,3 +6,13 @@
 4. O repositório `MarioHenriqueMeireles/calculadora-cientifica` destina-se aos artefatos, não ao código-fonte da aplicação. Não publicar código-fonte da calculadora neste repositório.
 5. Cada passo do artigo corresponde a uma versão recuperável dos artefatos, incluindo os documentos pedagógicos. Preservar as versões anteriores e atualizar o sumário a cada versão.
 6. A versão v0.1.2 registra somente as condições iniciais. Não antecipar requisitos detalhados, arquitetura, planejamento ou implementação sem delegação explícita.
+
+## Passo 3 — proposta de ampliação (v0.3.0)
+
+Pendente de aprovação humana; as regras iniciais permanecem vigentes. A proposta não autoriza implementação.
+
+As atividades deverão observar requisitos aprovados, arquitetura e método estabelecido. Não alterar unilateralmente requisitos, arquitetura, governança ou procedimentos. Resultados devem ser verificáveis e rastreáveis; tratar lacunas e impedimentos conforme o método. Selecionar fontes pertinentes, excluindo READMEs. A responsabilidade pela adequação dos resultados permanece humana. Alterações de governança exigem registro, avaliação e aprovação.
+
+- [Autonomia e controle](AUTONOMIA-E-CONTROLE.md)
+- [Gestão de recursos](GESTAO-DE-RECURSOS.md)
+- [Segurança](SEGURANCA.md)

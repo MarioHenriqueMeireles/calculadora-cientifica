@@ -1,7 +1,18 @@
 # Método de trabalho
 
-Esta pasta destina-se a reunir artefatos relativos a: Método de trabalho e organização das atividades delegadas.
+Passo 3 — v0.3.0. Propostas para avaliação e refinamento, sem autorização de implementação.
 
-No passo 1, ainda não há artefatos operacionais nesta pasta.
+## Sumário
+
+- [METODO-DE-TRABALHO.md](METODO-DE-TRABALHO.md)
+- [VERSIONAMENTO-E-INTEGRACAO.md](VERSIONAMENTO-E-INTEGRACAO.md)
+- [PLANEJAMENTO.md](PLANEJAMENTO.md)
+- [TESTES-E-HOMOLOGACAO.md](TESTES-E-HOMOLOGACAO.md)
+- [GESTAO-DE-CONTEXTOS.md](GESTAO-DE-CONTEXTOS.md)
+- [RASTREABILIDADE-E-CONTINUIDADE.md](RASTREABILIDADE-E-CONTINUIDADE.md)
+- [TRATAMENTO-DE-FALHAS.md](TRATAMENTO-DE-FALHAS.md)
+- [EVOLUCAO-DO-METODO.md](EVOLUCAO-DO-METODO.md)
+- [DELEGACAO-03.md](DELEGACAO-03.md)
+- [RESPOSTA-DELEGACAO-03.md](RESPOSTA-DELEGACAO-03.md)
 
 Este README é exclusivamente pedagógico.

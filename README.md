@@ -37,3 +37,22 @@ Mapeamento inicial, pendente de refinamento e aprovação. Consulte a [delegaç�
 - [6. Decisões a serem tomadas](docs/requisitos/DECISOES-PENDENTES.md)
 - [7. Priorização inicial dos requisitos](docs/requisitos/PRIORIZACAO.md)
 - [8. Resultado do mapeamento](docs/requisitos/RESULTADO-MAPEAMENTO.md)
+
+## Passo 3 — versão v0.3.0
+
+Proposta de governança e método, pendente de aprovação.
+
+- [AUTONOMIA-E-CONTROLE.md](docs/governanca/AUTONOMIA-E-CONTROLE.md)
+- [GESTAO-DE-RECURSOS.md](docs/governanca/GESTAO-DE-RECURSOS.md)
+- [SEGURANCA.md](docs/governanca/SEGURANCA.md)
+- [REGRAS.md](docs/governanca/REGRAS.md)
+- [METODO-DE-TRABALHO.md](docs/metodo/METODO-DE-TRABALHO.md)
+- [VERSIONAMENTO-E-INTEGRACAO.md](docs/metodo/VERSIONAMENTO-E-INTEGRACAO.md)
+- [PLANEJAMENTO.md](docs/metodo/PLANEJAMENTO.md)
+- [TESTES-E-HOMOLOGACAO.md](docs/metodo/TESTES-E-HOMOLOGACAO.md)
+- [GESTAO-DE-CONTEXTOS.md](docs/metodo/GESTAO-DE-CONTEXTOS.md)
+- [RASTREABILIDADE-E-CONTINUIDADE.md](docs/metodo/RASTREABILIDADE-E-CONTINUIDADE.md)
+- [TRATAMENTO-DE-FALHAS.md](docs/metodo/TRATAMENTO-DE-FALHAS.md)
+- [EVOLUCAO-DO-METODO.md](docs/metodo/EVOLUCAO-DO-METODO.md)
+- [DELEGACAO-03.md](docs/metodo/DELEGACAO-03.md)
+- [RESPOSTA-DELEGACAO-03.md](docs/metodo/RESPOSTA-DELEGACAO-03.md)

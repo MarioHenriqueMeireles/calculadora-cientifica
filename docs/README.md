@@ -21,3 +21,22 @@ Mapeamento inicial, pendente de refinamento e aprovação. Consulte a [delegaç�
 - [6. Decisões a serem tomadas](requisitos/DECISOES-PENDENTES.md)
 - [7. Priorização inicial dos requisitos](requisitos/PRIORIZACAO.md)
 - [8. Resultado do mapeamento](requisitos/RESULTADO-MAPEAMENTO.md)
+
+## Passo 3 — versão v0.3.0
+
+Proposta de governança e método, pendente de aprovação.
+
+- [AUTONOMIA-E-CONTROLE.md](governanca/AUTONOMIA-E-CONTROLE.md)
+- [GESTAO-DE-RECURSOS.md](governanca/GESTAO-DE-RECURSOS.md)
+- [SEGURANCA.md](governanca/SEGURANCA.md)
+- [REGRAS.md](governanca/REGRAS.md)
+- [METODO-DE-TRABALHO.md](metodo/METODO-DE-TRABALHO.md)
+- [VERSIONAMENTO-E-INTEGRACAO.md](metodo/VERSIONAMENTO-E-INTEGRACAO.md)
+- [PLANEJAMENTO.md](metodo/PLANEJAMENTO.md)
+- [TESTES-E-HOMOLOGACAO.md](metodo/TESTES-E-HOMOLOGACAO.md)
+- [GESTAO-DE-CONTEXTOS.md](metodo/GESTAO-DE-CONTEXTOS.md)
+- [RASTREABILIDADE-E-CONTINUIDADE.md](metodo/RASTREABILIDADE-E-CONTINUIDADE.md)
+- [TRATAMENTO-DE-FALHAS.md](metodo/TRATAMENTO-DE-FALHAS.md)
+- [EVOLUCAO-DO-METODO.md](metodo/EVOLUCAO-DO-METODO.md)
+- [DELEGACAO-03.md](metodo/DELEGACAO-03.md)
+- [RESPOSTA-DELEGACAO-03.md](metodo/RESPOSTA-DELEGACAO-03.md)
