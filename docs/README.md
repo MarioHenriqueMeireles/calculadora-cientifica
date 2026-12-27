@@ -53,3 +53,7 @@ Pendente de avaliação humana, sem autorização de implementação.
 - [Construção e gestão dos contextos](execucao/CONSTRUCAO-DE-CONTEXTOS.md)
 - [Definições arquiteturais propostas](arquitetura/DEFINICOES-ARQUITETURAIS.md)
 - [Decisões para avaliação humana](decisoes/DECISOES-DO-PLANO.md)
+
+## Passo 5 — proposta local v0.5.0
+
+Os procedimentos por incremento, as fichas de contexto e as pendências de aprovação estão no [sumário de execução](execucao/README.md).

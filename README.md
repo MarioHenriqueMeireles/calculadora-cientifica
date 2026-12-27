@@ -69,3 +69,13 @@ Pendente de avaliação humana, sem autorização de implementação.
 - [Construção e gestão dos contextos](docs/execucao/CONSTRUCAO-DE-CONTEXTOS.md)
 - [Definições arquiteturais propostas](docs/arquitetura/DEFINICOES-ARQUITETURAIS.md)
 - [Decisões para avaliação humana](docs/decisoes/DECISOES-DO-PLANO.md)
+
+## Passo 5 — proposta local v0.5.0
+
+A quinta delegação apresenta procedimentos e fichas por incremento para avaliação humana.
+
+- [Instrução da quinta delegação](docs/execucao/DELEGACAO-05.md)
+- [Resposta e verificação documental](docs/execucao/RESPOSTA-DELEGACAO-05.md)
+- [Runbooks de execução](docs/execucao/runbooks/README.md)
+- [Contextos de execução](docs/execucao/contextos/README.md)
+- [Pendências para avaliação](docs/execucao/PENDENCIAS-DOS-RUNBOOKS.md)

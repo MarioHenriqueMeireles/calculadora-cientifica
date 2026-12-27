@@ -1,0 +1,16 @@
+# Pendências para avaliação e aprovação dos runbooks
+
+> Proposta local v0.5.0. Os grupos D-01 a D-09 e seus vínculos LC, DE e FE permanecem no [registro de decisões do plano](../decisoes/DECISOES-DO-PLANO.md).
+
+| Pendência | Encaminhamento proposto e perfil | Decisão humana e prazo |
+| --- | --- | --- |
+| Autoridade das versões e escopo inicial (D-01, D-08) | P inventaria revisões a aprovar e confirma quais RF e RNF compõem o núcleo e quais ampliações podem ser adiadas | Aprovar requisitos, método, critérios e escopo do núcleo para fechar I-00. Confirmar cada ampliação antes de delegá-la |
+| Contrato comum insuficiente para motor e editor (D-02 a D-05, D-09) | A coordena N, U e V para propor formato canônico, serialização, unidade de posição do erro, exemplos localizados, falhas aritméticas e limites | Aprovar contrato, convenções e critérios iniciais para M-00. Fechar as parcelas científicas e complementares antes de cada incremento afetado |
+| Critérios quantitativos e referências em aberto (D-02, D-07) | V e N identificam origem, ambiente, carga, métrica, arredondamento e tolerância por família. U propõe cenários acessíveis e regionais mensuráveis | Aprovar condições de entrada em I-00 e metas e casos de cada incremento antes de executar. Eventual coleta técnica prévia depende de autorização própria |
+| Destino de código, recursos e evidências indefinidos (D-06, D-08) | E propõe ambiente e destino autorizado separado, área isolada por delegação, acesso mínimo e guarda de registros sanitizados | Autorizar acesso antes de qualquer uso e aprovar capacidade, tetos e localização dos registros para concluir I-00 |
+| Avaliação de componentes e homologação integrada aparecem em fases diferentes (D-08) | E e V propõem registrar avaliação da unidade antes da integração autorizada, regressão do conjunto após integrar e homologação da revisão candidata antes da promoção | Confirmar sequência, responsáveis e gates antes de fechar I-00. Aprovar eventual revisão do método se a sequência escolhida alterar a proposta v0.3.0 |
+| Mudanças concorrentes em interface e estado (D-08, D-09) | A e E propõem mapa de responsáveis por superfícies compartilhadas e ordem de integração, com execução sequencial quando houver conflito | Aprovar limites de concorrência e atribuições na delegação. Escalar alterações contratuais |
+| Estado local, persistência e cópia ainda sem contrato final (D-04, D-05, D-09) | A e U propõem fluxos e exemplos de reinício, retenção, dados inválidos, interrupção de escrita, descarte e cópia explícita | Aprovar configurações iniciais antes de I-02, preferência angular antes de I-04, cópia antes de I-05, memória antes de I-06 e histórico antes de I-07 |
+| Pacotes e autorização de distribuição indefinidos (D-06, D-08) | E e V propõem matriz de plataformas, formatos, assinatura quando aplicável, identificação da revisão empacotada e cenários offline | Aprovar distribuição antes de I-08, homologar a revisão candidata e autorizar promoção ou publicação quando cabível |
+
+A atribuição de executores, revisores e datas ocorre na delegação futura. Para qualquer encaminhamento, registrar alternativa escolhida, justificativa, agente preparador, responsável humano, data, revisão e efeitos sobre critérios e contextos. Preservar o estado pendente até haver registro verificável.

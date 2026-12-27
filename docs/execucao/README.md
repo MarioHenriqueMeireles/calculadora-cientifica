@@ -52,3 +52,13 @@ Descreve as fronteiras do motor Rust, do adaptador Tauri, da interface React, da
 ### Decisões para o plano de desenvolvimento
 
 Organiza em nove grupos, de D-01 a D-09, as questões que condicionam o plano. Relaciona lacunas e decisões de requisitos da v0.2.0 a propostas de solução e inclui questões de método, qualidade e arquitetura. Cada grupo identifica a origem, o impacto, os perfis que preparam a recomendação, a atribuição humana e o prazo previsto. Na revisão, ajuda a identificar quais decisões precisam ser avaliadas para concluir I-00 e quais podem ser tratadas antes dos incrementos dependentes. Uma mudança nas premissas pode exigir revisão do plano, do roadmap e dos contextos afetados. [Decisões do plano](../decisoes/DECISOES-DO-PLANO.md), [lacunas de requisitos](../requisitos/LACUNAS.md), [decisões pendentes de requisitos](../requisitos/DECISOES-PENDENTES.md), [roadmap](ROADMAP.md).
+
+## Passo 5 — proposta local v0.5.0
+
+A proposta aplica o plano aos nove incrementos. Cada runbook descreve a atividade e aponta para a ficha que identifica as fontes pertinentes e os insumos futuros. A avaliação humana precede as futuras delegações.
+
+- [Instrução da quinta delegação](DELEGACAO-05.md)
+- [Resposta e verificação documental](RESPOSTA-DELEGACAO-05.md)
+- [Sumário dos runbooks](runbooks/README.md)
+- [Sumário dos contextos](contextos/README.md)
+- [Pendências para avaliação](PENDENCIAS-DOS-RUNBOOKS.md)
