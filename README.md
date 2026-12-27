@@ -56,3 +56,16 @@ Proposta de governança e método, pendente de aprovação.
 - [EVOLUCAO-DO-METODO.md](docs/metodo/EVOLUCAO-DO-METODO.md)
 - [DELEGACAO-03.md](docs/metodo/DELEGACAO-03.md)
 - [RESPOSTA-DELEGACAO-03.md](docs/metodo/RESPOSTA-DELEGACAO-03.md)
+
+## Passo 4 — proposta v0.4.0
+
+Pendente de avaliação humana, sem autorização de implementação.
+
+- [Instrução da delegação 04](docs/execucao/DELEGACAO-04.md)
+- [Resposta à delegação 04](docs/execucao/RESPOSTA-DELEGACAO-04.md)
+- [Roadmap de desenvolvimento](docs/execucao/ROADMAP.md)
+- [Plano de desenvolvimento](docs/execucao/PLANO-DE-DESENVOLVIMENTO.md)
+- [Perfis de atuação](docs/execucao/PERFIS-DE-ATUACAO.md)
+- [Construção e gestão dos contextos](docs/execucao/CONSTRUCAO-DE-CONTEXTOS.md)
+- [Definições arquiteturais propostas](docs/arquitetura/DEFINICOES-ARQUITETURAIS.md)
+- [Decisões para avaliação humana](docs/decisoes/DECISOES-DO-PLANO.md)
